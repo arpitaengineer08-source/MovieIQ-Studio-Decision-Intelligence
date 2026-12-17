@@ -1,216 +1,75 @@
-# 🎬 MovieIQ – Studio Decision Intelligence
+# 🎬 MovieIQ — Studio Decision Intelligence
 
-An end-to-end Machine Learning and Business Intelligence dashboard that predicts movie box office success while providing interactive analytics, statistical insights, and business recommendations.
+An interactive **Business Intelligence and Machine Learning** application for exploring movie performance, comparing titles and testing budget scenarios.
 
-Built with **Python**, **Streamlit**, **Machine Learning**, and **Plotly** for an engaging and professional analytics experience.
+Built with **Python, Streamlit, pandas, scikit-learn and Plotly**.
 
----
+## What you can explore
 
-## 🚀 Features
+- **Performance dashboard** — movie-level KPIs, genre distribution and budget/revenue patterns.
+- **Exploratory and statistical analysis** — correlations, hypothesis tests and interpretable findings.
+- **Prediction engine** — estimate expected box-office revenue and success categories from movie attributes.
+- **Budget what-if analysis** — explore projected revenue, ROI and profit/loss under different budget assumptions.
+- **Movie comparison** — compare titles across budget, revenue, ratings, runtime and genre.
+- **Exports** — inspect data and download available analysis outputs.
 
-### 📊 Performance Dashboard
-- KPI Cards
-- Total Movies
-- Average Budget
-- Average Revenue
-- Success Rate
-- Average ROI
-- Genre Distribution
-- Budget vs Revenue Analysis
-- Revenue Insights
+## Technology
 
-### 🧪 Hypothesis Testing
-- Statistical Analysis
-- Correlation Matrix
-- Budget vs Revenue Relationship
-- Runtime vs Rating Analysis
-- p-value Interpretation
-- Test Statistics
-- Business Conclusions
+| Area | Tools |
+|---|---|
+| App | Streamlit |
+| Data analysis | Python, pandas, NumPy |
+| Machine learning | scikit-learn |
+| Visualisation | Plotly, Matplotlib |
+| Statistics | SciPy |
 
-### 🎯 Prediction Engine
-Predict a movie's expected performance using:
-- Budget
-- Genre
-- Runtime
-- Release Year
-- Popularity
-- Rating
-- Other movie attributes
+## Run locally
 
-Outputs:
-- Predicted Revenue
-- Success Probability
-- Revenue Category
-- Confidence Score
-
-### 💰 Budget Prediction (What-If Analysis)
-Experiment with different budgets and visualize:
-- Expected Revenue
-- ROI
-- Profit/Loss
-- Success Chance
-- Budget Impact
-
-### ⚖️ Movie Comparison
-Compare multiple movies based on:
-- Budget
-- Revenue
-- Rating
-- Runtime
-- Genre
-- Release Year
-
-Visual comparisons include:
-- Comparison Tables
-- Bar Charts
-- Radar Charts
-
-### 📁 Raw Data & Export
-- Dataset Preview
-- Search & Filter
-- Download CSV
-- Download Excel
-- Export Prediction Results
-
-### 💡 Insights & Recommendations
-Generate business insights including:
-- Best Performing Genres
-- Budget Recommendations
-- Revenue Trends
-- Studio Decision Support
-- Final Conclusions
-
----
-
-# 🛠 Tech Stack
-
-- Python
-- Streamlit
-- Pandas
-- NumPy
-- Scikit-learn
-- Plotly
-- Matplotlib
-- SciPy
-
----
-
-# 📂 Project Structure
-
-```
-MovieIQ/
-│
-├── app.py
-├── model/
-│   ├── trained_model.pkl
-│   └── encoder.pkl
-│
-├── data/
-│   ├── movies.csv
-│   └── processed_data.csv
-│
-├── assets/
-│   ├── images/
-│   └── icons/
-│
-├── utils/
-│   ├── preprocessing.py
-│   ├── prediction.py
-│   └── visualization.py
-│
-├── requirements.txt
-├── README.md
-└── LICENSE
-```
-
----
-
-# 📈 Dashboard Modules
-
-- 📊 Performance Dashboard
-- 🧪 Hypothesis Testing
-- 🎯 Prediction Engine
-- 💰 Budget Prediction
-- ⚖️ Movie Comparison
-- 📁 Raw Data & Export
-- 💡 Insights & Recommendations
-
----
-
-# 📊 Machine Learning Workflow
-
-1. Data Collection
-2. Data Cleaning
-3. Feature Engineering
-4. Exploratory Data Analysis
-5. Model Training
-6. Model Evaluation
-7. Revenue Prediction
-8. Business Insights
-
----
-
-# ▶️ Installation
-
-Clone the repository
+Clone the repository:
 
 ```bash
-git clone https://github.com/your-username/MovieIQ-Studio-Decision-Intelligence.git
-```
-
-Move into the project
-
-```bash
+git clone https://github.com/arpitaengineer08-source/MovieIQ-Studio-Decision-Intelligence.git
 cd MovieIQ-Studio-Decision-Intelligence
 ```
 
-Install dependencies
+Install dependencies:
 
 ```bash
 pip install -r requirements.txt
 ```
 
-Run the application
+Launch the application:
 
 ```bash
-streamlit run app.py
+streamlit run MovieIQ.py
 ```
 
----
+Streamlit will print the local address in your terminal.
 
-# 📸 Dashboard Preview
+## Repository structure
 
-Add screenshots here.
-
-Example:
-
+```text
+MovieIQ-Studio-Decision-Intelligence/
+├── MovieIQ.py
+├── model/
+├── data/
+├── assets/
+├── utils/
+├── requirements.txt
+└── README.md
 ```
-screenshots/dashboard.png
-screenshots/prediction.png
-screenshots/comparison.png
-```
 
----
+The folders above describe the project layout; check the repository for the current files and assets.
 
-# 🎯 Future Enhancements
+## Notes
 
-- Deep Learning Models
-- Real-time Movie Data API
-- Recommendation System
-- Sentiment Analysis
-- Actor & Director Analytics
-- Interactive Forecasting
-- Cloud Deployment
+- Predictions are estimates based on the available dataset and model; they are not guarantees of actual box-office performance.
+- Treat what-if outputs as scenario exploration, not financial forecasts.
+- Results depend on data quality, feature availability and model limitations.
 
----
+## Author
 
-# 👩‍💻 Author
+**Arpita Sharma**  
+B.Tech CSE — Data Science & Artificial Intelligence
 
-**Arpita Sharma**
-
-B.Tech CSE (Data Science & AI)
-
----
-
-## ⭐ If you found this project useful, don't forget to Star this repository!
+[GitHub profile](https://github.com/arpitaengineer08-source) · [LinkedIn](https://www.linkedin.com/in/arpita-sharma-9a1a381b7/)
